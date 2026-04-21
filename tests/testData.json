@@ -1,0 +1,17 @@
+[
+  {
+    "shipmentId": "SFDCVYU7",
+    "DriverName": "ARYA",
+    "trailerNumber": "56890000",
+    "trailerType": "Dry Van",
+    "carrier": "ABF Freight System",
+    "commentType": "On Time",
+    "dockDoor": "D208",
+    "inspectionName": "ARYA",
+    "loadingName": "ANJU",
+    "lineCount": "12",
+    "palletQuantity": "2",
+    "sealNumber": "SL000001",
+    "screenshotPath": "Screenshot 2026-04-08 183439.png"
+  }
+]
