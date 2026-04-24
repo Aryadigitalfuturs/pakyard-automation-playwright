@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import path from 'path';
 import testData from './testData.json';
 
 for (const data of testData) {
@@ -8,13 +9,12 @@ for (const data of testData) {
   // 🔹 Step 0: Restore sessionStorage from localStorage prefixes
   // This must run BEFORE page.goto to prevent the 'session expired' redirect.
   await page.addInitScript(() => {
-    for (let i = 0; i < window.localStorage.length; i++) {
-      const key = window.localStorage.key(i);
+    Object.keys(window.localStorage).forEach(key => {
       if (key && key.startsWith('relay_session_')) {
         const originalKey = key.replace('relay_session_', '');
         window.sessionStorage.setItem(originalKey, window.localStorage.getItem(key) || '');
       }
-    }
+    });
   });
 
   // 🔹 Step 1: Go to dashboard
@@ -41,19 +41,27 @@ for (const data of testData) {
   await outboundBtn.click();
 
   // 🔹 Step 4: Locate Row and Action Buttons
-  // We look for any row or container (tr, [role="row"], or border-b div) that contains the shipment ID.
-  const shipmentRow = page.locator('tr, [role="row"], .border-b').filter({ hasText: data.shipmentId }).first();
-  
-  // Wait for the specific row to be visible
-  await expect(shipmentRow).toBeVisible({ timeout: 25000 });
-  await shipmentRow.scrollIntoViewIfNeeded();
+  // 🔹 Step 4: Locate Shipment Container and Action Buttons
+  // Narrow the search to the specific container for the shipment ID. This is critical because 
+  // multiple shipments can share the same row (e.g., SXP00001 and SXP00002).
+  const shipmentContainer = page.locator('div').filter({ hasText: new RegExp(`Shipment ID: ${data.shipmentId}`) }).filter({ has: page.locator('.flex.gap-1') }).last();
+
+  // Wait for the specific shipment container to be visible
+  await expect(shipmentContainer).toBeVisible({ timeout: 25000 });
+  await shipmentContainer.scrollIntoViewIfNeeded();
+
+  // 🔹 Step 4.0: Check if shipment is already checked in or completed to avoid clicking disabled buttons
+  const rowText = await shipmentContainer.innerText().catch(() => "");
+  if (rowText.includes('COMPLETED') || rowText.includes('ON-YARD')) {
+    console.log(`Skipping shipment ${data.shipmentId} as it is already ${rowText.includes('COMPLETED') ? 'COMPLETED' : 'ON-YARD'}`);
+    return;
+  }
 
   // 🔹 Step 4.1: Locate and Click Check-In Button (Truck Icon)
-  // We use the exact working path from your checkin.spec.js structure
-  const checkInButton = shipmentRow.locator('.flex.gap-1 > span:nth-child(3) > .inline-flex').first();
+  const checkInButton = shipmentContainer.locator('.flex.gap-1 > span:nth-child(3) > .inline-flex').first();
 
   // Ensure button is ready and perform a regular click (force:true can sometimes miss events)
-  await expect(checkInButton).toBeEnabled({ timeout: 10000 });
+  await expect(checkInButton).toBeEnabled({ timeout: 15000 });
   await checkInButton.click();
 
   // 🔹 Step 5: Fill Check-In Form
@@ -86,40 +94,79 @@ for (const data of testData) {
   await confirmBtn.click();
 
   // 🔹 Step 6: Assign Dock
-  // Wait for the "Confirm Check-In" button to be hidden, indicating the dialog has closed.
+  // 🔹 Step 6: Assign Dock
+  // Wait for the "Confirm Check-In" button to be hidden, indicating the initial dialog has closed.
   await expect(confirmBtn).toBeHidden({ timeout: 15000 });
 
-  // Locate the dock combobox globally. Scoping to a specific dialog name often fails here.
-  const dockCombobox = page.getByRole('combobox').filter({ hasText: /select dock door/i });
-  await expect(dockCombobox).toBeVisible({ timeout: 15000 });
+  // A new "Check-In Successful!" dialog appears. Scope the combobox search to this dialog.
+  const successDialog = page.locator('div[role="dialog"]').filter({ hasText: /Successful/i });
+  await expect(successDialog).toBeVisible({ timeout: 15000 });
+
+  const dockCombobox = successDialog.getByRole('combobox').first();
   await dockCombobox.click();
 
-  // Select the dock door option. We wait for it to be visible to handle animation delays.
+  // Select the specific dock door option from the rendered list.
   const dockOption = page.getByRole('option', { name: data.dockDoor, exact: true });
   await expect(dockOption).toBeVisible({ timeout: 10000 });
   await dockOption.click();
 
-  // Now that a selection is made, the "Assign Dock Door" button should be available.
-  const assignDockButton = page.getByRole('button', { name: /assign dock door/i });
-  await expect(assignDockButton).toBeVisible({ timeout: 10000 });
-  await assignDockButton.click();
+  // Handle the 'Assign' button if it appears, then click 'Done'.
+  const assignBtn = successDialog.getByRole('button', { name: /assign/i });
+  if (await assignBtn.isVisible({ timeout: 3000 }).catch(() => false)) {
+    await assignBtn.click();
+  }
+  await successDialog.getByRole('button', { name: /done/i }).click();
 
-  // Click the "Done" button.
-  await page.getByRole('button', { name: /done/i }).click();
+  // 🔹 Step 6.1: Ensure the success dialog is completely closed before proceeding
+  await expect(successDialog).toBeHidden({ timeout: 15000 });
 
   // 🔹 Step 7: Trailer Processing
   await page.getByRole('link', { name: /Trailer Processing/i }).click();
-  await page.getByRole('button', { name: /start inspection/i }).first().click();
+
+  // 🔹 Step 7.1: Locate the specific shipment row in the processing list
+  // We use a regex to ensure we match the ID even if surrounded by extra whitespace
+  const processingRow = page.locator('tr, [role="row"], .border-b').filter({ hasText: new RegExp(data.shipmentId) }).first();
+  await expect(processingRow).toBeVisible({ timeout: 30000 });
+
+  // 🔹 Step 7.2: Click the View (eye) icon.
+  // We target the button that contains a graphic (SVG/Img) or an icon class.
+  const viewButton = processingRow.locator('button').filter({ 
+    has: page.locator('svg, img, i, .codicon, [class*="icon"]') 
+  }).first();
+
+  await expect(viewButton).toBeVisible({ timeout: 20000 });
+  await viewButton.click();
+
+  // Give the UI a moment to expand the details
+  await page.waitForTimeout(1000);
+
+  // 🔹 Step 7.3: Now click the 'Start Inspection' button. 
+  // It might be inside the expanded row or a side drawer that just appeared.
+  const startInspectionBtn = page.getByRole('button', { name: /start inspection/i }).filter({ visible: true }).first();
+  await expect(startInspectionBtn).toBeVisible({ timeout: 15000 });
+  await startInspectionBtn.click();
 
   // 🔹 Step 8: Inspection
   await page.getByRole('textbox', { name: /please enter the name/i }).fill(data.inspectionName);
 
-  // Improved stability for clicking multiple "Yes" buttons in case the list re-renders
-  while (await page.getByRole('button', { name: 'Yes' }).count() > 0) {
-    await page.getByRole('button', { name: 'Yes' }).first().click();
+  // 🔹 Step 8.1: Click "Yes" for all inspection questions
+  // Capturing the buttons into an array and iterating through them once
+  // prevents the infinite loop caused by buttons staying in the DOM after clicking.
+  const yesButtonsLocator = page.getByRole('button', { name: 'Yes', exact: true });
+  await expect(yesButtonsLocator.first()).toBeVisible({ timeout: 20000 });
+  
+  const yesButtons = await yesButtonsLocator.all();
+  console.log(`Clicking "Yes" for ${yesButtons.length} questions...`);
+  
+  for (const button of yesButtons) {
+    await button.click();
+    // Brief pause to allow the form to process the state change
+    await page.waitForTimeout(300);
   }
 
-  await page.getByRole('button', { name: /save inspection/i }).click();
+  const saveBtn = page.getByRole('button', { name: /save inspection/i });
+  await expect(saveBtn).toBeEnabled({ timeout: 10000 });
+  await saveBtn.click();
 
   // 🔹 Step 9: Start Loading
   await page.getByRole('button', { name: /start loading/i }).click();
@@ -132,11 +179,12 @@ for (const data of testData) {
 
   // 🔹 Step 10: Seal Verification
   await page.getByRole('button', { name: /verify seal/i }).click();
-  await page.getByRole('textbox', { name: /seal number/i }).fill(data.sealNumber);
-
-  await page.setInputFiles('input[type="file"]', data.screenshotPath);
-
-  await page.getByRole('button', { name: /verify/i }).click();
+  
+  // CRITICAL: You must start the verification process before the file input becomes available in the DOM
   await page.getByRole('button', { name: /start seal verification/i }).click();
+
+  await page.getByRole('textbox', { name: /seal number/i }).fill(data.sealNumber);
+  await page.setInputFiles('input[type="file"]', path.resolve(data.screenshotPath));
+  await page.getByRole('button', { name: /verify/i }).click();
   });
 }

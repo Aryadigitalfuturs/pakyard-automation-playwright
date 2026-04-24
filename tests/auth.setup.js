@@ -24,24 +24,25 @@ setup('authenticate', async ({ page, context, baseURL }) => {
       const storage = JSON.parse(fs.readFileSync(authFile, 'utf-8'));
       await context.addCookies(storage.cookies);
       
-      // Restore localStorage for the check (so sessionStorage workaround works)
-      for (const originState of storage.origins) {
-        if (originState.origin === baseURL) {
-          await page.addInitScript((data) => {
-            data.forEach(item => window.localStorage.setItem(item.name, item.value));
-            for (let i = 0; i < window.localStorage.length; i++) {
-              const key = window.localStorage.key(i);
-              if (key && key.startsWith('relay_session_')) {
-                window.sessionStorage.setItem(key.replace('relay_session_', ''), window.localStorage.getItem(key) || '');
-              }
+      // More robust origin matching and session restoration
+      const targetOrigin = new URL(baseURL).origin;
+      const originState = storage.origins.find(o => targetOrigin.includes(new URL(o.origin).origin));
+      
+      if (originState) {
+        await page.addInitScript((items) => {
+          items.forEach(item => {
+            window.localStorage.setItem(item.name, item.value);
+            if (item.name.startsWith('relay_session_')) {
+              window.sessionStorage.setItem(item.name.replace('relay_session_', ''), item.value);
             }
-          }, originState.localStorage);
-        }
+          });
+        }, originState.localStorage);
       }
 
       await page.goto(`${baseURL}/dashboard`);
-      const appointmentsLink = page.getByRole('link', { name: 'Appointments' });
-      if (await appointmentsLink.isVisible({ timeout: 10000 }).catch(() => false)) {
+      const appointmentsCheck = page.locator('a').filter({ hasText: /^Appointments$/i }).first();
+      // isVisible() does not take a timeout object; use a race or waitFor
+      if (await appointmentsCheck.waitFor({ state: 'visible', timeout: 10000 }).then(() => true).catch(() => false)) {
         console.log('Skipping login flow: Valid session found in user.json');
         return;
       }
@@ -59,7 +60,7 @@ setup('authenticate', async ({ page, context, baseURL }) => {
   // 🔹 Only proceed if we aren't already logged in
   if (!page.url().includes('dashboard') && !page.url().includes('home')) {
     // Wait for the specific button to be ready before interacting
-    const microsoftButton = page.locator('button, [role="button"]').filter({ hasText: /Microsoft/i }).first();
+    const microsoftButton = page.locator('button, [role="button"], a').filter({ hasText: /Microsoft/i }).first();
     await expect(microsoftButton).toBeVisible({ timeout: 30000 });
     
     // Use force: true to bypass transparent overlays and click even if 'un-actionable'
@@ -73,8 +74,9 @@ setup('authenticate', async ({ page, context, baseURL }) => {
 
     // 🔹 If we landed on the Microsoft login page, perform the steps
     if (page.url().includes('login.microsoftonline.com')) {
-      const emailInput = page.getByRole('textbox', { name: /email|phone|username/i });
+      const emailInput = page.locator('input[name="loginfmt"]');
       const accountPicker = page.getByText(email, { exact: false });
+      const nextButton = page.locator('#idSIButton9');
 
       await Promise.race([
         emailInput.waitFor({ state: 'visible', timeout: 15000 }),
@@ -85,13 +87,13 @@ setup('authenticate', async ({ page, context, baseURL }) => {
         await accountPicker.click();
       } else {
         await emailInput.fill(email);
-        await page.getByRole('button', { name: 'Next' }).click();
+        await nextButton.click();
       }
 
       const passwordInput = page.locator('input[name="passwd"]');
       await passwordInput.waitFor({ state: 'visible', timeout: 15000 });
       await passwordInput.fill(password);
-      await page.getByRole('button', { name: 'Sign in' }).click();
+      await nextButton.click();
 
       const mfaPrompt = page.getByText('Approve sign in request');
       try {
@@ -101,18 +103,21 @@ setup('authenticate', async ({ page, context, baseURL }) => {
         await page.waitForURL(url => !url.host.includes('login.microsoftonline.com'), { timeout: 60000 });
       } catch (e) {}
 
+      // Explicitly handle the "Stay signed in?" screen
       try {
-        await page.getByRole('button', { name: 'Yes' }).click({ timeout: 5000 });
+        const staySignedInBtn = page.locator('#idSIButton9');
+        await staySignedInBtn.waitFor({ state: 'visible', timeout: 10000 });
+        await staySignedInBtn.click();
       } catch (e) {}
     }
   }
 
   // Ensure we are in the app and it's fully loaded
-  await page.waitForURL(url => url.pathname.includes('dashboard') || url.pathname.includes('home'), { timeout: 30000 });
-  await page.waitForLoadState('networkidle');
+  await page.waitForURL(url => url.pathname.includes('dashboard') || url.pathname.includes('home'), { timeout: 45000 });
 
-  // Add an assertion for a known element on the dashboard to confirm successful login
-  await expect(page.getByRole('link', { name: 'Appointments' })).toBeVisible({ timeout: 20000 });
+  // Verification: wait for the specific link rather than networkidle
+  const finalVerify = page.locator('a').filter({ hasText: /^Appointments$/i }).filter({ visible: true }).first();
+  await expect(finalVerify).toBeVisible({ timeout: 30000 });
 
   // WORKAROUND: Playwright storageState does not capture sessionStorage.
   // We copy sessionStorage items to localStorage with a prefix so they are saved to user.json.

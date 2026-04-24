@@ -5,18 +5,26 @@ const authFile = path.join(__dirname, 'playwright/.auth/user.json');
 
 module.exports = defineConfig({
   testDir: './tests',
-  fullyParallel: true,
+
+  fullyParallel: false, // 🔴 important for auth stability
+
   reporter: 'html',
+
   use: {
+    baseURL: 'https://dev.pakyard.drinkpak.com',
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
-    baseURL: 'https://dev.pakyard.drinkpak.com',
+    headless: false, // 🔴 keep false for SSO stability
   },
+
   projects: [
-    { name: 'setup', testMatch: /auth\.setup\.js/ },
+    {
+      name: 'setup',
+      testMatch: /auth\.setup\.js/,
+    },
     {
       name: 'chromium',
-      use: { 
+      use: {
         ...devices['Desktop Chrome'],
         storageState: authFile,
       },

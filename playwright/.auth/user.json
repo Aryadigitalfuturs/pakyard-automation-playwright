@@ -1,18 +1,8 @@
 {
   "cookies": [
     {
-      "name": "ai_user",
-      "value": "1yW/DRQS4vxQrzjG6AeoNp|2026-04-20T12:43:33.755Z",
-      "domain": "dev.pakyard.drinkpak.com",
-      "path": "/",
-      "expires": 1808225013.75606,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "esctx-Kfej66b9dU",
-      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAfUrbKqwpyIyggdyfSwqzTK7eJaM8s_e1rPeL6PxEkfJAwfu4_2HUX8IzBvaSCAVU4ytof_WcSpGBQmsrBNRizg5rQIjflSyWyMDDlu0yKtzXFDSxbudUu_YmX1TzMb-mBz9uzI6bWGG8Rx--0yVe3CAA",
+      "name": "esctx-irqKjOnx8U",
+      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAA7dGrMdzupK6ji2pLK5OVNE_yLrfEWFmlgvgf8FOAUdmrzj43he7i5NuCeg98keFnBUK-TGNiFjWbw_-fAlJar35C2xWcBa87f6X2uvWcL_0teubudB_HqZIMsIa0x-UbhuI_m-TKarXD_ugTwPPtgyAA",
       "domain": ".login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -51,8 +41,8 @@
       "sameSite": "None"
     },
     {
-      "name": "esctx-CXlk5DXx28w",
-      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAyLO5T4tqRyYyRFuF6ZU-Co3cmrZJP9gfjvJNIB3A97wz5J6wO4_n99kXd-ZtfNS7HKASUdAx8leTyy00o4UlbFnZFZ7I7sjbMyFgE9vHtW0nChRRTdF_HC764pc8X4_4A0iIcxJr0NT1vl10b0NEhSAA",
+      "name": "esctx-nfybg6md7Tc",
+      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAqHv6I3vRyrtWbZQ0vIAgm1GR_Bof2HOz03Zt3YrXSdEzBhRVGrbHTBID-mO_9Et3hWWyG8lKg1RGb9eMOBqutn9omMnfatAcqW9CpCBxu9ckvLx9HMbrM1qAdYvins2DL6IFEKFZE59plM_PsKl_QyAA",
       "domain": ".login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -65,17 +55,17 @@
       "value": "0",
       "domain": ".login.microsoftonline.com",
       "path": "/",
-      "expires": 1810385020,
+      "expires": 1810545833,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "fpc",
-      "value": "AqXXcjXpYNJCpn4G2lSA-IM",
+      "value": "AoOiXsGsJs5Ano-tkH9WVhU",
       "domain": "autologon.microsoftazuread-sso.com",
       "path": "/",
-      "expires": 1779281022.346524,
+      "expires": 1779441835.324089,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -102,17 +92,17 @@
     },
     {
       "name": "wlidperf",
-      "value": "FR=L&ST=1776689024950",
+      "value": "FR=L&ST=1776849836959",
       "domain": ".microsoftonline.com",
       "path": "/",
-      "expires": 1810385024,
+      "expires": 1810545836,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "ESTSAUTHLIGHT",
-      "value": "+00401e2a-91ff-f23d-ade3-f339d565888d",
+      "value": "+00406c4a-033a-c309-64e2-282f39f379ae",
       "domain": "login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -121,8 +111,8 @@
       "sameSite": "None"
     },
     {
-      "name": "esctx-LVVe4StZe4k",
-      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAQkyeX2xpL_Rz0fgKmPaTyOO64PZP-B8TanwJV3KByGESHvdv3NEHCF9yvi2NM8EmzC4PmLjDWPXum-z6ayj8oqWO3kvRXpqT3AM4Mgnc2CT9eUzUYDzTNOYjatsSLxL9V_fCcqlvWoxxucJVSZlpLSAA",
+      "name": "esctx-QdXe3nD9Boo",
+      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAQsbkKJzY2O1semTeH_8jjWelz6Ylt8VseZgKVlFOUHzygyE9gGZYa4_RtEcol95lwecLxTV-baJhA-FcQhWQXiS6AyKKSQNpFYZI6MSPEN8zNBrVp2H2O8wIRuV4eFKqbZC4Z_SFbBVY2cdLxUElaiAA",
       "domain": ".login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -131,18 +121,8 @@
       "sameSite": "None"
     },
     {
-      "name": "esctx",
-      "value": "PAQABBwEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAA6q5sAhrqt5n8LNA0zpiM31799N2ZNosnW-fWvRy0MbiUr4HlgE1rXgSAb7uJEhmw3eJaWTwFzZhz1FXt3HItGWeH4keRfdbvdLJL0QehtYXSGRN-MdOB8W65wO77aj8bvLTquPgqUzO4Vx5VZs3t5sf7lnJyZew6GgHyPSrkjj0gAA",
-      "domain": ".login.microsoftonline.com",
-      "path": "/",
-      "expires": -1,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "esctx-QeRr0OkcaQU",
-      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAQiX5mN9a-erHhJZdDE-DaJ0SeHyujNdj-K5dfQdHhdzrKAjU7khoKMWTNQhvAuXtw1j4-FYEPn8f7QMnL_1hqf5PzcQhVxjPWR5hDZY_WveUzGwGF1aGgAiPY70Ak3YFK9jCZjK_DRHxseALJ_8KCSAA",
+      "name": "esctx-RWpI5gYKrXk",
+      "value": "AQABCQEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAABs4NgTh__Rl1Efh8xK9SLP2lSWH2ia86DCqZh6Lb1-fZh37OSFStkz_3V7awC1S0aSsv9M1XdaG8OVJWSuuGhBh_2xiRXSt2ugCRlxCy6d6dVSa883y2JNILAUuTcTn0uyP8tQBxFZKgFSzL2maCHiAA",
       "domain": ".login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -152,7 +132,7 @@
     },
     {
       "name": "uaid",
-      "value": "2deaeeef71224136b82d083c798b30cb",
+      "value": "191771780e2f48a9a1367d7263501c4a",
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
@@ -162,7 +142,7 @@
     },
     {
       "name": "MSPRequ",
-      "value": "id=N&lt=1776689039&co=0",
+      "value": "id=N&lt=1776849854&co=0",
       "domain": ".login.live.com",
       "path": "/",
       "expires": -1,
@@ -181,6 +161,16 @@
       "sameSite": "None"
     },
     {
+      "name": "ai_user",
+      "value": "oSPUMTZvYhGz7LvPTrfUzt|2026-04-22T09:24:22.900Z",
+      "domain": "dev.pakyard.drinkpak.com",
+      "path": "/",
+      "expires": 1808385862.90074,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "facility_id",
       "value": "2",
       "domain": "dev.pakyard.drinkpak.com",
@@ -192,27 +182,27 @@
     },
     {
       "name": "ESTSAUTHPERSISTENT",
-      "value": "1.AXUAFxxIaBZKkESmW4R2stkyNb4gsODVVx5Oj7gxPik8JWQAAAB1AA.BQABFwQAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cxAAAAAAALbv9_sps5hexiW1NWwHkK7o0YTZ_U-MxGcOw3pskpY3gvynoJVrkXbAPx2s2-NWYwWWKPMecMMX2EeDFkmcRWzrYg2ViY-jNJRbG1Bpyb-39oQV82jYAL_JlLO5BXcYGbkdHnn6kePCd8C23i-9HolgEPaOgRZhoIecP64xODTD7Elra_p-BMbjX4R1HctUiG4tpumK19ZFe_jzyotALGFvC_-UMFRBOW2-qOifxk_QjhNJOUA-hNXaFE-k7LfiCkU5uOxS28W5EsZi4trOCJqtHV4lSJlKhwSkkbpZrCmJOaaXkiyOfi_kN4939wXqPCKtjhbsHikrr29wVVcFPGkAmSZ4jcUYITad1CssEFigTpNrtpZ0CphJ-eJa5PixNxrdHnU6JDp0oYfhtxMncXYa1t3b9l9b078-teJlcrOVpkc0S3Q3LBVSO9Evb59dhdpaLEdVexK-VDvQTAE8zwGZUxLPO7aHPQaleQoSUfcp5nY386PDn7ViVOi_8l5xZaQ9OqV0WXiFFbBa2SWU5JPZ1JGz7qs_r_OK-gP9UqLjM2gfZqXgue_kwJAXAL2dZ4jy1kNj6ohKF0bb6sUGz-pMsX-XiMZBlXGLr4CgqiuDgfYX5n-u765qqJJ-dCYIzdNuO25KhFQMHDJsVEIgx3FfLItLPl7ukse0Ub0L3N1OPfmpJFJPFQvHw5Hv-_fOmfg0Bn-JCRko4Q2Pz_-xdA6AuRIWCxjEzyDXzAwf84t1In_MhGByfezUw0JrKbgmadPygAxF-11Dx0uVpyZ9uPydj2ig2KMhiU5MW6K6T74Z97I-XpNcUphLHlFu5TPf7CnKZXwl5JODqFNucpUs5s7XmaXumx-nhpX2BxQ_z4B-6kLQoKwrkAR7-IViQxh2O5qJg0bKSE1bkRGiYOcMYz0zcpQgKCwAMkIbKwDCO7Z3Y_Zx-ilLD1tdzp59dXBoSKLWFtVL4cAGaW325IVRxWnJW0tvOmLrgXdoYz-6s9Ua3mEtNsatGesm5imJSwC7mM-etlmxoQbTw48VbmowPAGqGxvkLIILbt8nHXMrGDD3OdbxooUWWyBPhmr7ciYgiY11KQZcEYcAztkazUiMaIHmUo5CNz4EM2uhDOv1uvEESwYiFScLY92GTjfhs0Wy2q6eQmN4h39mGNxBZ5_cBzjkTvt0UBpKs8elICQgpEgjYmNLi7NuG8YgGJycoR05LLM2daP_0JnQL48kYTLKlAj93fei16spyyl5lmycjRDOMK6mak50pIWp9hp_ZEGPGtLX6RBx9SHIcMC8mlZ0rIPgw09y2g9h1cWE",
+      "value": "1.AXUAFxxIaBZKkESmW4R2stkyNb4gsODVVx5Oj7gxPik8JWQAAAB1AA.BQABFwQAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cxAAAAAAAEjnNuAJuPuiLNpilCPVCCnIjV4cdoVJR8GBCsRgfg_VsMSF3rbqM1O1EDKCSgLHO5IRhZv3mN8CWljPdePgjpbnGwfqUQSv0bJyzxyVtjTxvUX4GNw7tIwjolkFovV4fzmLvqGf6HPsQoApjwoXK6TqJ8pmsptmyAm6DjNs9XhPcIgVf0f8KEJ-xaPunig2lotIEl8VAMrxU_PqC3slaz_ezN1MW0B5sANSMmBOBKNLW6V65K79gmOljAZ09DI78z4t2Hsl8yU7LCHi27Pqc07NoyZJa8uvoO1g7w2gpRYsIx4y0Ch-G_l76CmyJErF6otdPDwNFhblWj8-ig_TVS5_Fov6SNZz8BZ63jKllvb0qHgXaKIyrvR-j-c_GZ1SBTZnvzE4JeqEZiegVi4I4amosKIHPU4exqzh1uX1_-i9Jk70JtYfDSIvU3pKRMlLdD_fwHLMZYxHWX20r7qtUhNgTxb06XN8Nl_sIVC6m4w3-fBAyQhcYfj0neBA28XDy9SP7XeDG1iVXYp1OV_-rkdwhHxargtxbqSs8Nxx7E7DpSiHbyCkQAVxlPxHKy_DibxCIrfYo0c8OwgD-Jgnq3aAVBq7ORFG04aBVtr46V0_B2tYtupj7AsE6Nm5Cvviufxl0E29kNNpF3HWzCkOlZy6oIKeu44B_MjAqCbJQHh0AZumD2BQOf9PzC1ElizzqtBVG1vN7J0efv19XI-YYppLfCVtLk4VAPJNg_IZE7uFFC-e0C8yovZw-J6ij960lHNjg7rVWnE1InJtDCoH7F2nfPS56twRaQiFQXHSFGTaw_ggoEkpHCt_UAYfEArFl0INjV94Y1pSvX111yNptH8r5MVkm-OAw9nbsCTtCFCGHtsVb2EvHCkYMWJQOI3eVE2C-C6bkK3YEnpwihoL__KPtz5Oh-9XdXlY1PsYPLf0V0nsahwysO6c6PGud_8hmtPK474FxKEFReU7dExYABgf316oZTLsVeANmj_tisYCE3VWiYTgIRzoYdjtqO9bLNrhSbxBPjj3mGHRKyzH80v0iEaHH8IFnwqs3QXihhzIl4nvFDxiaL9ByBygytZBAk_lyZjGktPP-mXa2z1XstHHwz2iyjjKUirzgFvCQNaFebkejoWWSeWOK9SHYrPpG8AKBItqzRpMxHw-Vdg-Z-8-IZFObYUfKUaJKj2DY00kuabebEZ4dbAFVDqW0uk1vxQ35taqrsjvCcgZS-HHveqlrMVeJbAXyQNR_2O27hhZpvY72maWNreJuWaDHToThkY4sWm1R0KGOCpjHLth_drBu9qiUd6u_-ZI",
       "domain": ".login.microsoftonline.com",
       "path": "/",
-      "expires": 1784540539.562765,
+      "expires": 1784795113.261732,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "buid",
-      "value": "1.AXUAFxxIaBZKkESmW4R2stkyNb4gsODVVx5Oj7gxPik8JWQAAAB1AA.AQABGgEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzAwAAAAAA89CCdLzd7Tx08zZKVCyx_rCwUpcwSlW86hbD0fxG73HOiLUGajJRgt3XNDm0gG1XwtvTwWK4BigBA7MPL8ZQkySLeNXHjeXS85e8Jl7cUh_6jj38OLt6rv7K1M0N-0Eq-AucS0xIcfaOJRJwEmSO5TCNJAPHoQ3P3jHxrCfYNjlLpsEF4bGlLIzC_SNRw5kIXjLueg1G5aIavFQ_y90LbACBQr-3OdYpERrQyPZ7xsEYsUgOXJ9qNqB8iCgg5QHQSYnQsID0g5qG_t4y17wqICAA",
+      "value": "1.AXUAFxxIaBZKkESmW4R2stkyNb4gsODVVx5Oj7gxPik8JWQAAAB1AA.AQABGgEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzAwAAAAAAfeFIPzY3rBDfB9h2Sw6nSesqbKJ51n7sKgRpJ9Ob7S6drBUs15QhQHOXmRVcGUBxLKeOZ4BE38i0L8nG0UOVd-KgbyOOLfp29VbxETAlF_50PnS4D5WkAxG5wRfUjwg3J4jpXKi2ehaoNn6M8ZB6toyDDvfGhFY6_zVSw5Ypb2Olc8ToU77ZbavH9WtWJefkYSGcQMcUrh7tUtoVcs_KaxzviFUurE8-BqnPUDmelAutDi2-_cQa8ILhy1FaDoEAOermMQgIPyU1l-HGy8t52yAA",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1779356539.563412,
+      "expires": 1779611113.262692,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "SignInStateCookie",
-      "value": "CAgABFgIAAACvnsHKEvvRQb3Bz3Qc7wnaAwDs_wUA9P9Fdm9TdHNBcnRpZmFjdHMGAAAAAACXeB4GKpINWP0NmjXYAjHE7J1eCtm_4E6phd76LIK3BSWv7jgCkGeCJLxg1UYLx4yDvR93_hy-NoT7qj7AdiYeCfyQUrklu_36pE11AuMAT844Bf798i-YohOQrW5Twvrq2MDEI9sdoWWYaTTt9A3g53Ux41eMnJvEiP9Zo78BnDZtTvjhl4DXucEkgWKKQ1yr6OHHVYISpL75w0NaQZQbNj8L6PwZ5IVZmkUmV2LqweedDBiXGxAXBsrRgMWab2ebNHv4Now",
+      "value": "CAgABFgIAAACvnsHKEvvRQb3Bz3Qc7wnaAwDs_wUA9P9Fdm9TdHNBcnRpZmFjdHMGAAAAAAAJ6lcdF8-uq1F3kKS5Rrgq6odLftNwqL92WMc5QAoOP0d44m3xcWcUIY7vpmrAJJukuhy71cNNRP0O8H4s3IOzbjAmlLFff2yas1R_Tld-CvT6-G_-BLCjcVg4IMpjlNvD2HfqkX8_xMcMH20h036e9WB8OPBiUL3bTfNz11_2JBgNNFRu4ydZOOftP1PaMoYnYX81VtlCbbAPkEG0wp7284_vYfOs_rTHBEwR1RKlpXH5n6YYv9hog5VWha59yic5Tivg8Q",
       "domain": ".login.microsoftonline.com",
       "path": "/",
       "expires": -1,
@@ -222,20 +212,40 @@
     },
     {
       "name": "fpc",
-      "value": "An1sJ5hKTIVCtAy_1dFcsw_GJpUjAQAAAHc9eeEOAAAA",
+      "value": "AhnCG14PbJhPkpkg1MudjO_GJpUjAQAAAOUffeEOAAAA",
       "domain": "login.microsoftonline.com",
       "path": "/",
-      "expires": 1779356539.563686,
+      "expires": 1779611113.26307,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "token",
-      "value": "TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY%3D",
+      "name": "esctx",
+      "value": "PAQABBwEAAACvnsHKEvvRQb3Bz3Qc7wnaRXZvU3RzQXJ0aWZhY3RzDQAAAAAAkoXnmQrTryi9DsImRAdfWgdHBDu4GmqnMaADf8Jt2KGRPNLTgg4u4Bk3JFoeQTmQHesoJrUN67FvBMaltZYN8Ho5Mur5ftI15j_Vv5KXYmHhFMG5cHRjNW5QRc3ho8XO1uYbI5zAceF8HOQI3054FxYXMubhuCRb_gCraizl8wogAA",
+      "domain": ".login.microsoftonline.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ai_session",
+      "value": "uIdTs82p3AiqGxfRC83YWm|1777019100755|1777019114003",
       "domain": "dev.pakyard.drinkpak.com",
       "path": "/",
-      "expires": 1777369341.464214,
+      "expires": 1777020914.003709,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "token",
+      "value": "d5xML6B%2Fz8l754ltnVm1Eik8gfSsW0f6wrZk%2Fz4j9s0%3D",
+      "domain": "dev.pakyard.drinkpak.com",
+      "path": "/",
+      "expires": 1777623916.220591,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
@@ -245,30 +255,20 @@
       "value": "true",
       "domain": "dev.pakyard.drinkpak.com",
       "path": "/",
-      "expires": 1777369341.464321,
+      "expires": 1777623916.220801,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
     },
     {
       "name": "user",
-      "value": "%7B%22token%22%3A%22TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY%3D%22%2C%22userId%22%3A374%2C%22userType%22%3A%22drinkpak%22%2C%22userTypeId%22%3A1%2C%22firstTimeLogin%22%3Afalse%2C%22fullName%22%3A%22Arya%20%20K%20U%22%2C%22email%22%3A%22Arya.ku%40digitalfuturus.com%22%2C%22role%22%3A%7B%22roleId%22%3A1%2C%22roleName%22%3A%22Super%20Admin%22%2C%22description%22%3A%22Full%20system%20access%22%2C%22createdAt%22%3A%222025-08-12T11%3A03%3A46.000Z%22%2C%22createdBy%22%3A1%2C%22updatedAt%22%3A%222026-04-14T11%3A35%3A45.000Z%22%2C%22updatedBy%22%3A374%2C%22deletedAt%22%3Anull%2C%22deletedBy%22%3Anull%7D%2C%22roleId%22%3A1%7D",
+      "value": "%7B%22token%22%3A%22d5xML6B%2Fz8l754ltnVm1Eik8gfSsW0f6wrZk%2Fz4j9s0%3D%22%2C%22userId%22%3A374%2C%22userType%22%3A%22drinkpak%22%2C%22userTypeId%22%3A1%2C%22firstTimeLogin%22%3Afalse%2C%22fullName%22%3A%22Arya%20%20K%20U%22%2C%22email%22%3A%22Arya.ku%40digitalfuturus.com%22%2C%22role%22%3A%7B%22roleId%22%3A1%2C%22roleName%22%3A%22Super%20Admin%22%2C%22description%22%3A%22Full%20system%20access%22%2C%22createdAt%22%3A%222025-08-12T11%3A03%3A46.000Z%22%2C%22createdBy%22%3A1%2C%22updatedAt%22%3A%222026-04-14T11%3A35%3A45.000Z%22%2C%22updatedBy%22%3A374%2C%22deletedAt%22%3Anull%2C%22deletedBy%22%3Anull%7D%2C%22roleId%22%3A1%7D",
       "domain": "dev.pakyard.drinkpak.com",
       "path": "/",
-      "expires": 1777369341.464348,
+      "expires": 1777623916.220862,
       "httpOnly": true,
       "secure": true,
       "sameSite": "Lax"
-    },
-    {
-      "name": "ai_session",
-      "value": "gx/3ym4QglK7od9UfOGuYn|1776772456179|1776772458387",
-      "domain": "dev.pakyard.drinkpak.com",
-      "path": "/",
-      "expires": 1776774258.389287,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
     }
   ],
   "origins": [
@@ -281,7 +281,7 @@
         },
         {
           "name": "relay_session_api_cache_customer-companies-cache",
-          "value": "{\"data\":{\"status\":true,\"message\":\"Company list retrieved successfully\",\"data\":{\"rows\":[{\"company\":\"DPK\",\"name\":\"American Canning American Canning\"},{\"company\":\"PEL\",\"name\":\"Celsius Celsius Holdings, Inc Celsius Holdings, Inc\"},{\"company\":\"LDC\",\"name\":\"Liquid Death Corporation Liquid Death Corporation\"},{\"company\":\"LPC\",\"name\":\"LPC-01 Lemon Perfect Warehouse Lemon Perfect\"},{\"company\":\"TES\",\"name\":\"POPPI VNGR Beverage LLC\"},{\"company\":\"POPPI\",\"name\":\"POPPI World Market #901 World Market #901\"},{\"company\":\"TRB\",\"name\":\"Talking Rain USHyrdrations Dist Ctr\"},{\"company\":\"OLP\",\"name\":\"West Cost Cold Olipop WCC\"},{\"company\":\"ZOA\",\"name\":\"ZOA ZOA ENERGY LLC\"}],\"count\":9},\"debug\":{\"url\":\"https://azrwusdevpkyapim01.azure-api.net/api/user/customer/companies?\",\"method\":\"GET\",\"body\":{},\"headers\":{\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\",\"x-origin-url\":\"https://dev.pakyard.drinkpak.com\",\"Authorization\":\"Bearer TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY=\",\"Cookie\":\"token=TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY=\",\"device\":\"desktop\",\"page\":\"/dashboard\",\"domain\":\"dev.pakyard.drinkpak.com\",\"x-frontend-url\":\"https://dev.pakyard.drinkpak.com\"}}},\"timestamp\":1776764542960,\"ttl\":300000}"
+          "value": "{\"data\":{\"status\":true,\"message\":\"Company list retrieved successfully\",\"data\":{\"rows\":[{\"company\":\"DPK\",\"name\":\"American Canning American Canning\"},{\"company\":\"PEL\",\"name\":\"Celsius Celsius Holdings, Inc Celsius Holdings, Inc\"},{\"company\":\"LDC\",\"name\":\"Liquid Death Corporation Liquid Death Corporation\"},{\"company\":\"LPC\",\"name\":\"LPC-01 Lemon Perfect Warehouse Lemon Perfect\"},{\"company\":\"POPPI\",\"name\":\"POPPI World Market #901 World Market #901\"},{\"company\":\"WSW\",\"name\":\"Prmr Pckg Santa Fe Spr Waterloo Prmr Pckg Santa Fe Spr\"},{\"company\":\"TRB\",\"name\":\"Talking Rain USHyrdrations Dist Ctr\"},{\"company\":\"OLP\",\"name\":\"West Cost Cold Olipop WCC\"},{\"company\":\"ZOA\",\"name\":\"ZOA ZOA ENERGY LLC\"}],\"count\":9},\"debug\":{\"url\":\"https://azrwusdevpkyapim01.azure-api.net/api/user/customer/companies?\",\"method\":\"GET\",\"body\":{},\"headers\":{\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\",\"x-origin-url\":\"https://dev.pakyard.drinkpak.com\",\"Authorization\":\"Bearer d5xML6B/z8l754ltnVm1Eik8gfSsW0f6wrZk/z4j9s0=\",\"Cookie\":\"token=d5xML6B/z8l754ltnVm1Eik8gfSsW0f6wrZk/z4j9s0=\",\"device\":\"desktop\",\"page\":\"/dashboard\",\"domain\":\"dev.pakyard.drinkpak.com\",\"x-frontend-url\":\"https://dev.pakyard.drinkpak.com\"}}},\"timestamp\":1777019117134,\"ttl\":300000}"
         },
         {
           "name": "relay_session_AI_sentBuffer_1",
@@ -289,11 +289,11 @@
         },
         {
           "name": "relay_session_api_cache_user_data",
-          "value": "{\"data\":{\"status\":true,\"message\":\"User data retrieved successfully\",\"data\":{\"data\":{\"token\":\"TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY=\",\"userId\":374,\"userType\":\"drinkpak\",\"userTypeId\":1,\"firstTimeLogin\":false,\"fullName\":\"Arya  K U\",\"email\":\"Arya.ku@digitalfuturus.com\",\"role\":{\"roleId\":1,\"roleName\":\"Super Admin\",\"description\":\"Full system access\",\"createdAt\":\"2025-08-12T11:03:46.000Z\",\"createdBy\":1,\"updatedAt\":\"2026-04-14T11:35:45.000Z\",\"updatedBy\":374,\"deletedAt\":null,\"deletedBy\":null},\"roleId\":1,\"permissions\":[{\"role_id\":1,\"object_id\":3,\"permission_key\":\"view-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"create-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"edit-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"revert-checkin\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"delete-appointment\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"view-manage-customers\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"invite-customer\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"edit-customer\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"delete-customer\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"edit-trailer-processing\"},{\"role_id\":1,\"object_id\":9,\"permission_key\":\"view-manual-check-in\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"view-bulletin-board\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"create-bulletin\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"view-dock-doors\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"view-parking-slot\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"create-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"edit-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"detele-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"door.available\"},{\"role_id\":1,\"object_id\":6,\"permission_key\":\"view-manage-dp\"},{\"role_id\":1,\"object_id\":6,\"permission_key\":\"edit-dp-user\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"view-manage-carriers\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"invite-carrier\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"edit-carrier\"},{\"role_id\":1,\"object_id\":2,\"permission_key\":\"view-dashboard\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"checkin-appointment\"},{\"role_id\":1,\"object_id\":1,\"permission_key\":\"view-home\"},{\"role_id\":1,\"object_id\":12,\"permission_key\":\"view-reports\"},{\"role_id\":1,\"object_id\":11,\"permission_key\":\"download-inbound-document\"},{\"role_id\":1,\"object_id\":11,\"permission_key\":\"download-outbound-document\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"view-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"create-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"reload-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"download-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"delete-appointment-report\"},{\"role_id\":1,\"object_id\":14,\"permission_key\":\"view-settings\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"create-schedule\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"create-exception\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"edit-exception\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"delete-exception\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"create-email-config\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"edit-email-config\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"delete-email-config\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"view-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"create-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"edit-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"delete-carrier-scac\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"view-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"create-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"edit-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"delete-role-config\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"allow-inspection-reject\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"view-trailer-processing\"},{\"role_id\":1,\"object_id\":9,\"permission_key\":\"create-manual-check-in\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"delete-bulletin\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"edit-bulletin\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"delete-carrier\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"complete.checkout.bol\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"override-bol\"}]}},\"debug\":{\"url\":\"https://azrwusdevpkyapim01.azure-api.net/api/user/auth/user-data?\",\"method\":\"GET\",\"body\":{},\"headers\":{\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\",\"x-origin-url\":\"https://dev.pakyard.drinkpak.com\",\"Authorization\":\"Bearer TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY=\",\"Cookie\":\"token=TJADBNbCOzEmpuGJvSlShdQVRa8Im6CrX0TQLW6cozY=\",\"device\":\"desktop\",\"page\":\"/home\",\"domain\":\"dev.pakyard.drinkpak.com\",\"x-frontend-url\":\"https://dev.pakyard.drinkpak.com\"}}},\"timestamp\":1776772458250,\"ttl\":300000}"
+          "value": "{\"data\":{\"status\":true,\"message\":\"User data retrieved successfully\",\"data\":{\"data\":{\"token\":\"d5xML6B/z8l754ltnVm1Eik8gfSsW0f6wrZk/z4j9s0=\",\"userId\":374,\"userType\":\"drinkpak\",\"userTypeId\":1,\"firstTimeLogin\":false,\"fullName\":\"Arya  K U\",\"email\":\"Arya.ku@digitalfuturus.com\",\"role\":{\"roleId\":1,\"roleName\":\"Super Admin\",\"description\":\"Full system access\",\"createdAt\":\"2025-08-12T11:03:46.000Z\",\"createdBy\":1,\"updatedAt\":\"2026-04-14T11:35:45.000Z\",\"updatedBy\":374,\"deletedAt\":null,\"deletedBy\":null},\"roleId\":1,\"permissions\":[{\"role_id\":1,\"object_id\":3,\"permission_key\":\"view-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"create-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"edit-appointments\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"revert-checkin\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"delete-appointment\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"view-manage-customers\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"invite-customer\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"edit-customer\"},{\"role_id\":1,\"object_id\":4,\"permission_key\":\"delete-customer\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"edit-trailer-processing\"},{\"role_id\":1,\"object_id\":9,\"permission_key\":\"view-manual-check-in\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"view-bulletin-board\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"create-bulletin\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"view-dock-doors\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"view-parking-slot\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"create-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"edit-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"detele-dock-door\"},{\"role_id\":1,\"object_id\":7,\"permission_key\":\"door.available\"},{\"role_id\":1,\"object_id\":6,\"permission_key\":\"view-manage-dp\"},{\"role_id\":1,\"object_id\":6,\"permission_key\":\"edit-dp-user\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"view-manage-carriers\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"invite-carrier\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"edit-carrier\"},{\"role_id\":1,\"object_id\":2,\"permission_key\":\"view-dashboard\"},{\"role_id\":1,\"object_id\":3,\"permission_key\":\"checkin-appointment\"},{\"role_id\":1,\"object_id\":1,\"permission_key\":\"view-home\"},{\"role_id\":1,\"object_id\":12,\"permission_key\":\"view-reports\"},{\"role_id\":1,\"object_id\":11,\"permission_key\":\"download-inbound-document\"},{\"role_id\":1,\"object_id\":11,\"permission_key\":\"download-outbound-document\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"view-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"create-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"reload-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"download-appointment-report\"},{\"role_id\":1,\"object_id\":13,\"permission_key\":\"delete-appointment-report\"},{\"role_id\":1,\"object_id\":14,\"permission_key\":\"view-settings\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"create-schedule\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"create-exception\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"edit-exception\"},{\"role_id\":1,\"object_id\":15,\"permission_key\":\"delete-exception\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"create-email-config\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"edit-email-config\"},{\"role_id\":1,\"object_id\":16,\"permission_key\":\"delete-email-config\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"view-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"create-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"edit-carrier-scac\"},{\"role_id\":1,\"object_id\":17,\"permission_key\":\"delete-carrier-scac\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"view-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"create-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"edit-role-config\"},{\"role_id\":1,\"object_id\":18,\"permission_key\":\"delete-role-config\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"allow-inspection-reject\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"view-trailer-processing\"},{\"role_id\":1,\"object_id\":9,\"permission_key\":\"create-manual-check-in\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"delete-bulletin\"},{\"role_id\":1,\"object_id\":8,\"permission_key\":\"edit-bulletin\"},{\"role_id\":1,\"object_id\":5,\"permission_key\":\"delete-carrier\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"complete.checkout.bol\"},{\"role_id\":1,\"object_id\":10,\"permission_key\":\"override-bol\"}]}},\"debug\":{\"url\":\"https://azrwusdevpkyapim01.azure-api.net/api/user/auth/user-data?\",\"method\":\"GET\",\"body\":{},\"headers\":{\"Content-Type\":\"application/json\",\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36\",\"x-origin-url\":\"https://dev.pakyard.drinkpak.com\",\"Authorization\":\"Bearer d5xML6B/z8l754ltnVm1Eik8gfSsW0f6wrZk/z4j9s0=\",\"Cookie\":\"token=d5xML6B/z8l754ltnVm1Eik8gfSsW0f6wrZk/z4j9s0=\",\"device\":\"desktop\",\"page\":\"/dashboard\",\"domain\":\"dev.pakyard.drinkpak.com\",\"x-frontend-url\":\"https://dev.pakyard.drinkpak.com\"}}},\"timestamp\":1777019117065,\"ttl\":300000}"
         },
         {
           "name": "relay_session_AI_buffer_1",
-          "value": "[{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.272Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.eeaa7fdfe2b0467c.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/dashboard?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:00.620\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/dashboard?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.eeaa7fdfe2b0467c\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-eeaa7fdfe2b0467c-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"private, no-cache, no-store, max-age=0, must-revalidate\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:17 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.275Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.00e49aa3059b4714.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-carriers?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:00.625\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-carriers?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.00e49aa3059b4714\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-00e49aa3059b4714-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:17 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.273Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.21ec07645c754307.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/appointments?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:00.628\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/appointments?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.21ec07645c754307\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-21ec07645c754307-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:17 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.274Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.4f84abc93522426f.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-customers?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:00.628\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-customers?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.4f84abc93522426f\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-4f84abc93522426f-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:17 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.276Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.26c63218d8fd4da3.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-dp-users?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:02.090\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-dp-users?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.26c63218d8fd4da3\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-26c63218d8fd4da3-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:17 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:18.322Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.506f8375363e47b9.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"POST /api/notification/bulletin-for-user\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:02.058\\\",\\\"success\\\":true,\\\"data\\\":\\\"POST /api/notification/bulletin-for-user\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"POST\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"content-type\\\\\\\":\\\\\\\"application/json\\\\\\\",\\\\\\\"device\\\\\\\":\\\\\\\"desktop\\\\\\\",\\\\\\\"domain\\\\\\\":\\\\\\\"dev.pakyard.drinkpak.com\\\\\\\",\\\\\\\"page\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.506f8375363e47b9\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-506f8375363e47b9-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"no-cache\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"application/json\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:18 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:19.025Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.06fd155211c24e5a.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-dock-doors?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:01.699\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/manage-dock-doors?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.06fd155211c24e5a\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-06fd155211c24e5a-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:19 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:19.028Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.009387281fed42c8.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/bulletin-board?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:01.697\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/bulletin-board?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.009387281fed42c8\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-009387281fed42c8-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"s-maxage=31536000\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:19 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\",\\\\\\\"x-nextjs-cache\\\\\\\":\\\\\\\"HIT\\\\\\\",\\\\\\\"x-nextjs-prerender\\\\\\\":\\\\\\\"1, 1\\\\\\\",\\\\\\\"x-nextjs-stale-time\\\\\\\":\\\\\\\"300\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:19.031Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.2287c8a81e5243e4.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/manual-check-in?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:02.006\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/manual-check-in?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.2287c8a81e5243e4\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-2287c8a81e5243e4-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"private, no-cache, no-store, max-age=0, must-revalidate\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:19 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0},{\"item\":\"{\\\"time\\\":\\\"2026-04-21T11:54:20.379Z\\\",\\\"iKey\\\":\\\"38f85752-00a3-42b9-8892-67f00f645156\\\",\\\"name\\\":\\\"Microsoft.ApplicationInsights.38f8575200a342b9889267f00f645156.RemoteDependency\\\",\\\"tags\\\":{\\\"ai.user.id\\\":\\\"1yW/DRQS4vxQrzjG6AeoNp\\\",\\\"ai.session.id\\\":\\\"gx/3ym4QglK7od9UfOGuYn\\\",\\\"ai.device.id\\\":\\\"browser\\\",\\\"ai.device.type\\\":\\\"Browser\\\",\\\"ai.operation.name\\\":\\\"/home\\\",\\\"ai.operation.id\\\":\\\"35490185a1e1466fbe222970f9b4bcc5\\\",\\\"ai.application.ver\\\":\\\"1.1.2\\\",\\\"ai.internal.sdkVersion\\\":\\\"javascript:3.3.11\\\"},\\\"data\\\":{\\\"baseType\\\":\\\"RemoteDependencyData\\\",\\\"baseData\\\":{\\\"id\\\":\\\"|35490185a1e1466fbe222970f9b4bcc5.221bcb83af1a45a1.\\\",\\\"ver\\\":2,\\\"name\\\":\\\"GET https://dev.pakyard.drinkpak.com/trailer-processing?_rsc=t7il6\\\",\\\"resultCode\\\":\\\"200\\\",\\\"duration\\\":\\\"00:00:00.765\\\",\\\"success\\\":true,\\\"data\\\":\\\"GET https://dev.pakyard.drinkpak.com/trailer-processing?_rsc=t7il6\\\",\\\"target\\\":\\\"dev.pakyard.drinkpak.com\\\",\\\"type\\\":\\\"Fetch\\\",\\\"properties\\\":{\\\"HttpMethod\\\":\\\"GET\\\",\\\"requestHeaders\\\":\\\"{\\\\\\\"next-router-state-tree\\\\\\\":\\\\\\\"%5B%22%22%2C%7B%22children%22%3A%5B%22(admin-pages)%22%2C%7B%22children%22%3A%5B%22(sas-view)%22%2C%7B%22children%22%3A%5B%22home%22%2C%7B%22children%22%3A%5B%22__PAGE__%22%2C%7B%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%5D%7D%2Cnull%2Cnull%2Ctrue%5D\\\\\\\",\\\\\\\"next-url\\\\\\\":\\\\\\\"/home\\\\\\\",\\\\\\\"rsc\\\\\\\":\\\\\\\"1\\\\\\\",\\\\\\\"Request-Id\\\\\\\":\\\\\\\"|35490185a1e1466fbe222970f9b4bcc5.221bcb83af1a45a1\\\\\\\",\\\\\\\"traceparent\\\\\\\":\\\\\\\"00-35490185a1e1466fbe222970f9b4bcc5-221bcb83af1a45a1-01\\\\\\\"}\\\",\\\"responseHeaders\\\":\\\"{\\\\\\\"cache-control\\\\\\\":\\\\\\\"private, no-cache, no-store, max-age=0, must-revalidate\\\\\\\",\\\\\\\"content-encoding\\\\\\\":\\\\\\\"gzip\\\\\\\",\\\\\\\"content-type\\\\\\\":\\\\\\\"text/x-component\\\\\\\",\\\\\\\"date\\\\\\\":\\\\\\\"Tue, 21 Apr 2026 11:54:19 GMT\\\\\\\",\\\\\\\"request-context\\\\\\\":\\\\\\\"appId=cid-v1:\\\\\\\",\\\\\\\"transfer-encoding\\\\\\\":\\\\\\\"chunked\\\\\\\",\\\\\\\"vary\\\\\\\":\\\\\\\"RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Accept-Encoding\\\\\\\"}\\\"},\\\"measurements\\\":{}}}}\",\"cnt\":0}]"
+          "value": "[]"
         }
       ]
     }
